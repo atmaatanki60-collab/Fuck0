@@ -1132,12 +1132,7 @@ if (process.argv[3]) {
 });
 
 // Ek separate function banana behtar hai taaki ise "error" aur "close" dono jagah use kar sakein
-function cleanupResources() {
-    try {
-        if (connection && !connection.destroyed) {
-            connection.destroy();
-            console.log("Connection resource destroyed.");
-        }
+cleanupResources
         
         if (client && !client.destroyed) {
             client.destroy();
